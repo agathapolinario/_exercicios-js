@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Detran</title>
+</head>
+
+<body>
+    <h1> Sistemas de Multa</h1>
+    Velocidade do carro:
+    <input type="number" name="velocidade" id="txtvel"> km/h
+    <input type="button" value="verificar" onclick="calcular()">
+    <div id="res"> Resultado</div>
+    <script>
+        function calcular() {
+            let text = document.getElementById('txtvel')
+            let res = document.getElementById('res')
+            let vel = Number(text.value)
+            res.innerHTML = ` Sua velocidade atual é de ${vel} km/h`
+            if(vel > 60){
+                res.innerHTML = `voce está multado por excesso de velocidade`
+            }
+            else{ res.innerHTML += ` Dirija-se sempre com cinto de segurança!` }
+           
+        }
+    </script>
+</body>
+
+</html>
